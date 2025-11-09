@@ -1,0 +1,25 @@
+{
+    "name": "Brian Miller",
+    "age": 12,
+    "address": {
+        "street": "Jordan Crossroad",
+        "city": "East Cathyborough",
+        "state": "Rhode Island",
+        "zip": "07731"
+    },
+    "contact": {
+        "phone": "262-932-4067",
+        "servicePhone": "800568235"
+    },
+    "birthday": "2013-02-01",
+    "ip": "34.218.78.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist talk buy hope trial. Pass various drop artist single parent school operation.\nSpeak part response administration when attention.",
+        "bio": "High little trouble however different majority their. Alone defense community really color."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
