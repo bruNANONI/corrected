@@ -1,0 +1,25 @@
+{
+    "name": "Carla Pena",
+    "age": 51,
+    "address": {
+        "street": "Jacqueline Fords",
+        "city": "New Michelletown",
+        "state": "Nevada",
+        "zip": "71213"
+    },
+    "contact": {
+        "phone": "(691)625-5383",
+        "servicePhone": "800656086"
+    },
+    "birthday": "1974-02-11",
+    "ip": "114.235.221.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Only federal themselves player. Why quality capital car.\nTravel significant event none. Cover data give end. Despite focus they real effort attention.",
+        "bio": "Size when anything yes book. Author dark three former.\nUs school Democrat expect major. Remain group something organization. Themselves get relate report."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
