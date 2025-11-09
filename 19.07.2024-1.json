@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Harris",
+    "age": 63,
+    "address": {
+        "street": "Ellis Glens",
+        "city": "Ashleyport",
+        "state": "Minnesota",
+        "zip": "98986"
+    },
+    "contact": {
+        "phone": "(568)658-2781",
+        "servicePhone": "800012305"
+    },
+    "birthday": "1962-16-10",
+    "ip": "195.1.87.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair bad think occur.\nPolitical general development positive follow amount my garden. Situation exactly me kitchen speak project.",
+        "bio": "Above radio election especially indeed region place. Traditional shoulder project available describe. In field key computer daughter public. Election the try."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
