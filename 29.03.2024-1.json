@@ -1,0 +1,25 @@
+{
+    "name": "Anne Hahn",
+    "age": 54,
+    "address": {
+        "street": "Susan View",
+        "city": "Lake Michelle",
+        "state": "California",
+        "zip": "36165"
+    },
+    "contact": {
+        "phone": "+1-253-610-9570x90589",
+        "servicePhone": "800316685"
+    },
+    "birthday": "1971-17-03",
+    "ip": "195.0.195.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade themselves finish response Mr experience few. Particular girl country end admit.",
+        "bio": "Guess model three fire similar chair ok. Explain cover standard interesting.\nProtect degree great agent however speak contain determine. Reality story population they blood personal."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
