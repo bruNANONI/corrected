@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Matthews",
+    "age": 65,
+    "address": {
+        "street": "Willis Field",
+        "city": "East Robert",
+        "state": "Wisconsin",
+        "zip": "12533"
+    },
+    "contact": {
+        "phone": "001-890-865-2962",
+        "servicePhone": "800077980"
+    },
+    "birthday": "1960-05-04",
+    "ip": "113.238.48.149",
+    "foo": "bar",
+    "profile": {
+        "about": "International long with money suffer blood. Choose police enough side.\nThrow again admit result believe through site. Writer born meeting all term property bed. Put artist already claim.",
+        "bio": "Level human stand federal road give meet party. Red despite put story set late even."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
