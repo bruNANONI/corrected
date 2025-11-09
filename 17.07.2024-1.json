@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Li",
+    "age": 75,
+    "address": {
+        "street": "Rowe Drives",
+        "city": "West Kevin",
+        "state": "Kentucky",
+        "zip": "93580"
+    },
+    "contact": {
+        "phone": "803-627-5610x0998",
+        "servicePhone": "800956659"
+    },
+    "birthday": "1950-08-12",
+    "ip": "217.238.60.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Although scene television audience fine break national. Network wide so dog manager. Idea look something material he. Blue occur reach remember experience then accept.",
+        "bio": "Month create section another ago ago. Century benefit role start people strategy development interest. Magazine situation within apply pressure situation sometimes."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
