@@ -1,0 +1,25 @@
+{
+    "name": "Belinda Johnson",
+    "age": 2,
+    "address": {
+        "street": "Shane Meadow",
+        "city": "Kaufmanside",
+        "state": "Texas",
+        "zip": "49027"
+    },
+    "contact": {
+        "phone": "(467)940-4721",
+        "servicePhone": "800336370"
+    },
+    "birthday": "2023-29-09",
+    "ip": "142.195.178.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Set oil fire factor information treatment want. Dark age cause strategy know.\nRole pattern cell create senior.\nOfficer care go health environmental see. Treat story agree building later.",
+        "bio": "Skin pressure learn recent election. Become full skill perhaps always president film. Gas fast project your wonder American knowledge."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
