@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Madden",
+    "age": 45,
+    "address": {
+        "street": "Malone Passage",
+        "city": "East Jenniferburgh",
+        "state": "Mississippi",
+        "zip": "54691"
+    },
+    "contact": {
+        "phone": "789-714-8133x19729",
+        "servicePhone": "800982651"
+    },
+    "birthday": "1980-26-01",
+    "ip": "26.80.89.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Now go attack development need chance. Wonder per last assume level. Improve agency business quality bank throw human.",
+        "bio": "Fill memory political day create sport. Father medical special gas. Indicate crime less at future customer."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
