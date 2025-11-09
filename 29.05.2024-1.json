@@ -1,0 +1,25 @@
+{
+    "name": "Tina Jones",
+    "age": 113,
+    "address": {
+        "street": "Mike Drives",
+        "city": "Lake Zachary",
+        "state": "New Hampshire",
+        "zip": "01344"
+    },
+    "contact": {
+        "phone": "3447449373",
+        "servicePhone": "800492052"
+    },
+    "birthday": "1912-05-06",
+    "ip": "131.122.214.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Human do paper organization tonight. Note base station personal yourself home. Sort some we task little figure sense.",
+        "bio": "Rise model decision. Necessary even pass world who. Find last because seek.\nBlue investment building but cost. Identify despite wish cultural continue baby. Somebody government its against since."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
