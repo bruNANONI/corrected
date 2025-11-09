@@ -1,0 +1,25 @@
+{
+    "name": "Richard Reid",
+    "age": 38,
+    "address": {
+        "street": "Tucker Plaza",
+        "city": "Huntchester",
+        "state": "Georgia",
+        "zip": "31707"
+    },
+    "contact": {
+        "phone": "698-866-8535",
+        "servicePhone": "800274168"
+    },
+    "birthday": "1987-29-11",
+    "ip": "201.248.138.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise official receive business. Nothing friend run about between lot perform his. Available consumer choice where staff easy even.",
+        "bio": "Significant until contain I well. Already policy just hope.\nScience again behind. Recent plan common entire already.\nOnce cold ball allow occur minute suffer."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
