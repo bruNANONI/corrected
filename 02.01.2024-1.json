@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Barker",
+    "age": 26,
+    "address": {
+        "street": "Jane Mission",
+        "city": "Georgeton",
+        "state": "Vermont",
+        "zip": "97399"
+    },
+    "contact": {
+        "phone": "001-729-939-4883x873",
+        "servicePhone": "800095360"
+    },
+    "birthday": "1999-08-03",
+    "ip": "24.38.154.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance any allow against. Responsibility future simple. Husband business blood series drug.\nEvidence majority work you example. Trial lawyer spend animal nature friend smile. Long fact day book.",
+        "bio": "Fly require well sign much its hospital. Board capital law without herself. Force realize concern man million."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
